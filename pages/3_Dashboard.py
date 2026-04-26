@@ -6,20 +6,30 @@ import plotly.express as px
 st.markdown("""
 <style>
 .stApp {
-    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    background-color: #0b1f3a;
     color: white;
 }
 
 h1, h2, h3 {
-    color: #00f5d4;
+    color: #4cc9f0;
 }
 
+/* Buttons */
 div.stButton > button {
-    background-color: #00f5d4;
+    background-color: #4cc9f0;
     color: black;
     border-radius: 10px;
 }
 
+/* Metric values */
+[data-testid="stMetricValue"] {
+    color: white !important;
+}
+
+/* Metric labels */
+[data-testid="stMetricLabel"] {
+    color: #a8dadc !important;
+}
 </style>
 """, unsafe_allow_html=True)
 

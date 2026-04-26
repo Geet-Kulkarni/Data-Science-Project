@@ -22,19 +22,29 @@ st.set_page_config(page_title="ML Model | DisasterFin", layout="wide")
 st.markdown("""
 <style>
 .stApp {
-    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    background-color: #0b1f3a;
     color: white;
 }
-h1, h2, h3 { color: #00f5d4; }
+
+h1, h2, h3 {
+    color: #4cc9f0;
+}
+
+/* Buttons */
 div.stButton > button {
-    background-color: #00f5d4;
+    background-color: #4cc9f0;
     color: black;
     border-radius: 10px;
-    font-weight: bold;
 }
-.stApp {
-    background-image: radial-gradient(circle at 20% 20%, rgba(0,255,255,0.07), transparent),
-                      radial-gradient(circle at 80% 80%, rgba(255,0,255,0.07), transparent);
+
+/* Metric values */
+[data-testid="stMetricValue"] {
+    color: white !important;
+}
+
+/* Metric labels */
+[data-testid="stMetricLabel"] {
+    color: #a8dadc !important;
 }
 </style>
 """, unsafe_allow_html=True)
